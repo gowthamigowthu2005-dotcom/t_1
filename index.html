@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Login Forms </title>
+</head>
+<body style="background-color:lightblue"> 
+<h1 style="text-align:center;color:red"> <u> Ticket Booking Form </u></h1>
+<form action=" " method="post" >
+	<label> Full Name: </label> 
+	<input type="text" id="textbox" name="box1" size=20px required>
+<br>
+<br>
+	<label> Email: </label>
+	<input type="email" id="emailbox" name="box2" required>
+<br>
+<br>
+	<label> Phone Number: </label> 
+	<input type="tel" id="phoneno" name="phone" required>
+<br>
+<br>
+	<label> Offer-code : </label>
+	<input type="text" id="textbox" name="code" value="Not-avl" disabled	 >
+<br>
+<br>
+	<label> Set-password: </label>
+<br>
+
+	<input type="password" id="password" name="box4" maxlength="5" required>
+<br>
+<br>
+   	<label> Ticket - ID : </label>
+	<input type="text" id="textbox" name="box5" value="TC1457" readonly>
+<br>
+<br>
+	<label> From: </label> <br>
+	<textarea id="address" name="adress" required>
+	</textarea>
+<br>
+<br>
+	<label> To: </label> <br>
+	<input type="text" id="textbox" name="box6" required>
+<br>
+<br>
+	<label> Journey Date: </label> <br>
+	<input type="date" id="date" name="today">
+<br>
+<br>
+	<label> Food: </label> <br>
+	<input type="checkbox" id="check1" name="group1">Idili and sambar <br>
+	<input type="checkbox" id="check1" name="group1">Dosa and chatni <br>
+	<input type="checkbox" id="check1" name="group1">Chapati and sambar <br>
+	<input type="checkbox" id="check1" name="group1">Rice and Sambar <br>
+<br>
+	<label> Journey Type: </label>
+	<br>
+	<input type="radio" id="radiobutton" name="group1"> ONE WAY <br>
+	<input type="radio" id="radiobutton" name="group1"> ROUND WAY <br>
+<br>
+	<label> Choose the Class: </label>
+	<select id="dropdown" name="ABC">
+<option>--select class </option>
+<option> AC Sleeper </option>
+<option> NON - AC Sleeper </option>
+<option> GENERAL</option>
+</select>
+<br>
+<br>
+	<label> Number of tickets :</label>
+	<input type="number" id="num" name="num1"  min="10" max="15" required>
+<br>
+<br>
+	<label> Addrees  (optional) : </label>
+	<input type="text" id="textbox" name="addr">
+<br>
+<br>
+<label> Prefered Time: </label>
+	<input type="time" id="t1" name="t2">
+<br>
+<br>
+	<label> Address : </label>
+<br>
+	<textarea id="address" name="address"  name="adress" row="5" >
+</textarea>
+<br>
+<br>
+	<input type="Submit" >
+<br>
+<br>
+	<input type="reset">
+
+</form>
+</body>
+</html>
